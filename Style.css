@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+.navbar{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000; 
+   background: #fff;
+   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+
+    
+    
+}
+.jigar{
+    width: 200px;
+    display: flex;
+    align-items: center;
+    font-size: 1.5em;
+    color: #333
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 1.1em;
+}
+.atribute{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 35px;
+
+    
+}
+a:hover{
+    color: blue;
+    text-decoration: underline;
+    border: 2px solid aquamarine;
+}
+.jigar:hover{
+    color: rgb(235, 170, 50);
+}
+
