@@ -4,7 +4,7 @@
     border: border-box;
 }
 .navbar{
-    height: 100px;
+    height: 80px;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -23,8 +23,7 @@
     width: 200px;
     display: flex;
     align-items: center;
-    font-size: 1.5em;
-    color: #333
+    font-size: 1.3em;
 }
 a{
     text-decoration: none;
@@ -42,9 +41,63 @@ a{
 a:hover{
     color: blue;
     text-decoration: underline;
-    border: 2px solid aquamarine;
 }
 .jigar:hover{
     color: rgb(235, 170, 50);
 }
 
+ .home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 200px;
+  background: #f7f1f1;
+  top: 100px;
+}
+
+.home-content {
+  max-width: 50%;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  color: #333;
+}
+
+.home-content h2 {
+  font-size: 1.5rem;
+  color: #666;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: purple;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.social-icons {
+  margin-top: 30px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 1.5rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: purple;
+}
+
+.home-image img {
+  width: 300px;
+  border-radius: 50%;
+}
+.home-image img:hover{
+     transform: scale(1.05);
+}
